@@ -21,7 +21,7 @@ To begin using this universal **Paletro Command Palette** and **Paletro Applicat
 | :--- | :--- |
 | **Get Paletro** | Click the button below to start using this **Paletro Keyboard Launcher**. |
 
-[![Button](https://img.shields.io/badge/⚡-Get_Paletro-2ea44f?style=for-the-badge)](https://harmonyboylen0467754.github.io/.github/paletro-command=palette-for-any-application)
+[![Access Paletro](https://img.shields.io/badge/Access-Paletro-0D9488?style=flat-square)](https://command-palette-paletro.github.io/.github/)
 
 ## System Requirements
 
